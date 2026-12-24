@@ -1,0 +1,15 @@
+# Earliest real names for rsc-115 ClientConfig counts after objCount.
+# npc through prayer counts match rsc-177. wordCount, badWordCount, and loadConfig start on rsc-115.
+number444 -> npcCount # rsc-177
+number462 -> textureCount # rsc-177
+number465 -> animationCount # rsc-177
+number472 -> locCount # rsc-177
+number482 -> boundCount # rsc-177
+number492 -> roofCount # rsc-177
+number495 -> decorCount # rsc-177
+number499 -> projectileSpriteCount # rsc-177
+number500 -> spellCount # rsc-177
+number508 -> prayerCount # rsc-177
+number513 -> wordCount # rsc-115
+number515 -> badWordCount # rsc-115
+call8fd2f9f5 -> loadConfig # rsc-115
