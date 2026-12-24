@@ -1,0 +1,4 @@
+# rsc-115 ViewBox. call30d68b7e is assigned from getGraphics. call187 is Component.size().width. call188 is Component.size().height minus the title inset. No later client names these three.
+jagex/client/ViewBox.call30d68b7e=frameGraphics
+jagex/client/ViewBox.call187=getWindowWidth
+jagex/client/ViewBox.call188=getWindowHeight
