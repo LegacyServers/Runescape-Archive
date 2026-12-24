@@ -1,0 +1,2 @@
+# rsc-115 establishes the name. No later client names this pixmap entity-sprite draw.
+call3f614d -> drawEntitySprite
