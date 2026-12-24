@@ -1,0 +1,8 @@
+doServerKeyProperties() -> isPauseButton
+doServerKeyProperties(int) -> isOpTransmitted
+doServerKeyProperties2() -> getTargetMask
+doServerKeyProperties3(int) -> unpackTargetMask
+doServerKeyProperties22() -> getAncestorDepth
+doServerKeyProperties222() -> isDragTarget
+doServerKeyProperties2222b() -> isUseTarget
+doServerKeyProperties2222() -> isMoveable
