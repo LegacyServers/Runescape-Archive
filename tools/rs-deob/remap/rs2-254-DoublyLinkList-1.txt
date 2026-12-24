@@ -1,0 +1,2 @@
+DoublyLinkList.valueDoublyLinkList1=_flowObfuscator1
+DoublyLinkList.valueDoublyLinkList2=_flowObfuscator2
