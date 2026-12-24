@@ -1,0 +1,9 @@
+BZip2State.valueBZip2State1=MTFA_SIZE
+BZip2State.valueBZip2State2=MTFL_SIZE
+BZip2State.valueBZip2State3=BZ_MAX_ALPHA_SIZE
+BZip2State.valueBZip2State4=BZ_MAX_CODE_LEN
+BZip2State.valueBZip2State5=BZ_RUNB
+BZip2State.valueBZip2State6=BZ_N_GROUPS
+BZip2State.valueBZip2State7=BZ_G_SIZE
+BZip2State.valueBZip2State8=BZ_N_ITERS
+BZip2State.valueBZip2State9=BZ_MAX_SELECTORS
