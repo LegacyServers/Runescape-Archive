@@ -1,0 +1,2 @@
+# rsc-159 MudPix. Earliest client with this sprite-id draw.
+call3f614d -> drawSprite
