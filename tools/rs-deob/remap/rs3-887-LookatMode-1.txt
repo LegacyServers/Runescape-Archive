@@ -1,0 +1,1 @@
+doLookatMode2/0=hasBackgroundSound
