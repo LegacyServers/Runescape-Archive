@@ -1,0 +1,1 @@
+doMillisTimer222/3 -> getCategoryCount
