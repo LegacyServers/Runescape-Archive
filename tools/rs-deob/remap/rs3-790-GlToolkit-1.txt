@@ -1,0 +1,2 @@
+# Earliest real name: rs3-902 GlToolkit. abi queries GL_ARB_texture_non_power_of_two.
+abi -> GlToolkit
