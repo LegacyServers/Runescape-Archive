@@ -1,0 +1,6 @@
+GameShell.valueGameShell1=_flowObfuscator1
+GameShell.valueGameShell2=_flowObfuscator2
+GameShell.valueGameShell3=_flowObfuscator3
+GameShell.valueGameShell4=_flowObfuscator4
+GameShell.valueGameShell5=_flowObfuscator5
+GameShell.valueGameShell6=_flowObfuscator6
