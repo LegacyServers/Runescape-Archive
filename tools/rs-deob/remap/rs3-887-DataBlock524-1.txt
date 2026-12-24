@@ -1,0 +1,6 @@
+# Earliest real names: equal normalized body, same parameter count.
+# doDataBlock1039/1 and doDataBlock10392/1: rs3-910 BitTreeDecoder.
+# doDataBlock1039/4: rs3-910 Decoder.
+doDataBlock1039/1 -> decode
+doDataBlock1039/4 -> reverseDecode
+doDataBlock10392/1 -> reverseDecode
