@@ -1,0 +1,2 @@
+# rs3-887 GWC, established by rs3-910 PlayerSkillXPTable
+doGWC2/1 -> getXP
