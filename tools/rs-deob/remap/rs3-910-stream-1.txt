@@ -1,0 +1,7 @@
+doStream(Buffer, int, int) -> bindBuffer
+doStream() -> getPosition
+doStream(int) -> setOffset
+doStream2(int) -> writeByte
+doStream(float) -> writeFloatBigEndian
+doStream2(float) -> writeFloatLittleEndian
+doStream2() -> flush
