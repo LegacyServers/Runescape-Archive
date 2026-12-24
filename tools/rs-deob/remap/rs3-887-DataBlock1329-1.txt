@@ -1,0 +1,2 @@
+# Earliest real name: rs3-910 DxTexture_Sub1, equal normalized body, same parameter count.
+doDxVolumeTexturePart3/6 -> download
