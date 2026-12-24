@@ -1,0 +1,16 @@
+# rsc-115 Polygon3D. Earliest real names for screen bounds, depth, face normal, and the draw list.
+jagex/client/Polygon3D.number1001=linkedFace
+jagex/client/Polygon3D.number1000=drawIndex
+jagex/client/Polygon3D.number985=minScreenX
+jagex/client/Polygon3D.number986=minScreenY
+jagex/client/Polygon3D.number987=maxScreenX
+jagex/client/Polygon3D.number988=maxScreenY
+jagex/client/Polygon3D.number989=minZ
+jagex/client/Polygon3D.number990=maxZ
+jagex/client/Polygon3D.number992=face
+jagex/client/Polygon3D.number993=depth
+jagex/client/Polygon3D.number994=normalX
+jagex/client/Polygon3D.number995=normalY
+jagex/client/Polygon3D.number996=normalZ
+jagex/client/Polygon3D.number997=normalDot
+jagex/client/Polygon3D.number998=fillIndex
