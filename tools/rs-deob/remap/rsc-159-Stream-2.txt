@@ -1,0 +1,4 @@
+# rsc-159 Stream. Earliest real names from rsc-115: readBytes, startPacket, finishPacket.
+jagex/Stream.call143=readBytes
+jagex/Stream.call6c7d81d6=startPacket
+jagex/Stream.call60c8c054=finishPacket
