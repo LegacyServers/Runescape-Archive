@@ -1,0 +1,6 @@
+callce3f88fa -> sendCommand
+call486 -> showLoginMessage
+call207 -> onAdminLogin
+call2975af -> onLoginSuccess
+callea3e37 -> clearSession
+call494 -> canReadPackets
