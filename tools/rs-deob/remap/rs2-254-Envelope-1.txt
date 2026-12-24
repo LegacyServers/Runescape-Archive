@@ -1,0 +1,2 @@
+Envelope.valueEnvelope1=_flowObfuscator1
+Envelope.valueEnvelope2=_flowObfuscator2
