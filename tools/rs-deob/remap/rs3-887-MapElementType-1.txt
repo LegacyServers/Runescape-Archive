@@ -1,0 +1,3 @@
+# Earliest real names: rs3-910 QuestType, equal normalized body, same parameter count.
+doMapElementType2/2 -> questRequirementMet
+doMapElementType22/1 -> allRequirementsMet
