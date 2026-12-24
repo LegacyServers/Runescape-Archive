@@ -1,0 +1,2 @@
+# rs3-887 SocketStreamWriter, established by rs3-910 HeadbarType
+doSocketStreamWriter2/2=loadSprite
