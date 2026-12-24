@@ -1,0 +1,2 @@
+# Earliest real name: rs3-902 FontPart, equal normalized body, same parameter count.
+doFontPart11/5 -> drawChar
