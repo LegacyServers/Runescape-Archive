@@ -1,0 +1,10 @@
+doStringTools(CharSequence, char) -> countChar
+doStringTools(Object[], int, int) -> concat
+doStringTools(CharSequence) -> isInt
+doStringTools(CharSequence, int, boolean) -> isIntRadix
+doDataBlock12722(CharSequence, int, boolean) -> parseIntRadix
+doStringTools(int, boolean) -> toStringSigned
+doStringTools(int, int, boolean) -> toStringRadix
+doStringTools3(CharSequence) -> rawHashCode
+doDataBlock12722222(CharSequence) -> longHashCode
+doStringTools(String, char, String) -> replaceChar
