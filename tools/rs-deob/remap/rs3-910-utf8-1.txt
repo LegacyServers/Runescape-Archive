@@ -1,0 +1,3 @@
+doUtf8(CharSequence) -> encodedLength
+doUtf8(byte[], int, CharSequence) -> encode
+doUtf8(byte[], int, int) -> decode
