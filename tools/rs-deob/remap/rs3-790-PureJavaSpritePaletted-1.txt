@@ -1,0 +1,1 @@
+DataBlock2501 -> PureJavaSpritePaletted
