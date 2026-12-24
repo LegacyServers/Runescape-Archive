@@ -1,0 +1,3 @@
+# rs3-887 Statics. Standard names are the rs3-910 ScriptRunner names.
+Statics.doStatics3222b46/1=random_sound_pitch
+Statics.doStatics3222b54/1=getbit_range
