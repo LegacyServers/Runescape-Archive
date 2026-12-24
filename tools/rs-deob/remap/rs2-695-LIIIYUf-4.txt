@@ -1,0 +1,24 @@
+# rs2-695 LIIIYUf. Earliest real names; later clients still use placeholders.
+LIIIYUf.valueLIIIYUf119=CHATCOL2
+LIIIYUf.valueLIIIYUf120=blaugr
+LIIIYUf.valueLIIIYUf121=violeta
+LIIIYUf.valueLIIIYUf122=CHATCOL5
+LIIIYUf.valueLIIIYUf126=brillante1
+LIIIYUf.valueLIIIYUf127=brillante2
+LIIIYUf.valueLIIIYUf128=brillante3
+LIIIYUf.valueLIIIYUf129=ondulation
+LIIIYUf.valueLIIIYUf2=traceTokenTable
+LIIIYUf.valueLIIIYUf134=seqTypeCache
+LIIIYUf.valueLIIIYUf135=clientParameterNode
+LIIIYUf.opLIIIYUf5=alwaysReturnFalse
+LIIIYUf.opLIIIYUf6=generateMipmaps
+LIIIYUf.opLIIIYUf7=packLanguageLines
+LIIIYUf.opLIIIYUf8=readLanguageLine
+LIIIYUf.opLIIIYUf9=applyFogRange
+LIIIYUf.opLIIIYUf10=runScriptOpcode
+LIIIYUf.opLIIIYUf11=xorShortChars
+LIIIYUf.opLIIIYUf12=readStoredInt
+LIIIYUf.opLIIIYUf13=decodeTraceToken
+LIIIYUf.opLIIIYUf14=attachRenderbuffer
+LIIIYUf.opLIIIYUf15=getCachedSeqType
+LIIIYUf.opLIIIYUf16=allocateByteBuffer
