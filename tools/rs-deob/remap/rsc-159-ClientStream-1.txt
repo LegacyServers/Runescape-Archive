@@ -1,0 +1,6 @@
+ClientStream.call139=read
+ClientStream.call140=available
+ClientStream.flag673=closed
+ClientStream.flag678=writerClosed
+ClientStream.number675=bufLen
+ClientStream.number676=bufPos
