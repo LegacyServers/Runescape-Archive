@@ -1,0 +1,4 @@
+Component.valueComponent1=_flowObfuscator1
+Component.valueComponent2=_flowObfuscator2
+Component.valueComponent3=unusedShort1
+Component.valueComponent4=unusedBoolean1
