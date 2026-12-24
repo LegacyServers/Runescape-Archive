@@ -1,0 +1,7 @@
+# rs2-254 CollisionMap flow constants. Established by rs2-254.
+CollisionMap.valueCollisionMap1=_flowObfuscator1
+CollisionMap.valueCollisionMap2=_flowObfuscator2
+CollisionMap.valueCollisionMap3=_flowObfuscator3
+CollisionMap.valueCollisionMap4=_flowObfuscator4
+CollisionMap.valueCollisionMap5=_flowObfuscator5
+CollisionMap.valueCollisionMap6=_flowObfuscator6
