@@ -1,0 +1,10 @@
+doAlgorithms(String[], int[]) -> quicksortStrings
+doAlgorithms(String[], int[], int, int) -> quicksortStringsRange
+doAlgorithms2(int[], int[], int, int) -> quicksortInts
+doAlgorithms3(long[], int[], int, int) -> quicksortLongs
+doAlgorithms4(float[], int[], int, int) -> quicksortFloatKeys
+doAlgorithms(int[], float[], float[]) -> quicksortIntFloats
+doAlgorithms(int[], float[], float[], int, int) -> quicksortIntFloatsRange
+doAlgorithms5(int[], Object[], int, int) -> quicksortObjects
+doAlgorithms(long[], Object[]) -> quicksortLongObjects
+doAlgorithms6(long[], Object[], int, int) -> quicksortLongObjectsRange
