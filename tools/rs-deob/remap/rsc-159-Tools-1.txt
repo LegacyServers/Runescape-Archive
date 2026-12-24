@@ -1,0 +1,11 @@
+# rsc-159 Tools. read is rsc-177 Tools.read. loadJagFile, encodeChat, charIndex, decodeChat, censorChat, matchCensorChar, isWordChar, and packWordCount are the rsc-115 names. censorWordCount is the rsc-159 bad-word list count.
+jagex/Tools.call541827d3=read
+jagex/Tools.call2e3198b4=loadJagFile
+jagex/Tools.call3cc33792=encodeChat
+jagex/Tools.call18c46ebf=charIndex
+jagex/Tools.call85aa3cc8=decodeChat
+jagex/Tools.call7c884ded=censorChat
+jagex/Tools.call4e831c9a=matchCensorChar
+jagex/Tools.call196=isWordChar
+jagex/Tools.number663=censorWordCount
+jagex/Tools.number665=packWordCount
