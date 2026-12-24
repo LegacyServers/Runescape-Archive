@@ -1,0 +1,7 @@
+# rsc-159 BZip2. Earliest real name: findSymbolIndex from rsc-115. The five unread constants are named on rsc-159.
+deob/BZip2.call1349d657=findSymbolIndex
+deob/BZip2.number645=unusedConstant1
+deob/BZip2.number646=unusedConstant2
+deob/BZip2.number649=unusedConstant0
+deob/BZip2.number655=unusedConstant0b
+deob/BZip2.number656=unusedConstant1b
