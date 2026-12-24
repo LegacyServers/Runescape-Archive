@@ -1,0 +1,13 @@
+# rsc-115 jagex.Tools. No later client names these members.
+number617 -> badWordCount (rsc-115)
+number619 -> wordCount (rsc-115)
+call541827d3 -> openStream (rsc-115)
+call165 -> p8 (rsc-115)
+call174 -> hashName (rsc-115)
+call2e3198b4 -> loadFile (rsc-115)
+call3cc33792 -> encodeChat (rsc-115)
+call18c46ebf -> charIndex (rsc-115)
+call85aa3cc8 -> decodeChat (rsc-115)
+call7c884ded -> censorChat (rsc-115)
+call4e831c9a -> charsMatch (rsc-115)
+call186 -> charsContinue (rsc-115)
