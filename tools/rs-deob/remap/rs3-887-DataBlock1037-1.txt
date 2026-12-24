@@ -1,0 +1,2 @@
+# Earliest real name: rs3-910 ClientScriptHelpers, equal normalized body, same parameter count.
+doDataBlock720/3 -> getByTrigger
