@@ -1,0 +1,5 @@
+doNanoTimer() -> resetClock
+doNanoTimer2() -> millisUntilTick
+doNanoTimer(long) -> advanceTick
+doNanoTimer22() -> getClockNanos
+doNanoTimer3() -> averageElapsedNanos
