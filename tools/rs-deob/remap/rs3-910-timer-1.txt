@@ -1,0 +1,6 @@
+doTimer() -> createTimer
+doTimer(long) -> sleepForCycles
+doNanoTimer() -> resetClock
+doNanoTimer2() -> millisUntilTick
+doNanoTimer(long) -> advanceTick
+doNanoTimer22() -> getClockNanos
