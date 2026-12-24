@@ -1,0 +1,5 @@
+# Earliest real names: rsc-159 PcmPlayer.
+call69 -> stopPlayback
+call70 -> setSamples
+number1047 -> samplePos
+number1048 -> sampleEnd
