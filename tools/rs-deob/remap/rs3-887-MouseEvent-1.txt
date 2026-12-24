@@ -1,0 +1,2 @@
+doMouseEvent2/0=clampDisplayCoord
+doMouseEvent2222b6/0=getZoom
