@@ -1,0 +1,3 @@
+# DataBlock1936 matches rs3-887 AlphaMode. The prior AlphaMode enum is SkillXpMode.
+DataBlock1936 -> AlphaMode
+AlphaMode -> SkillXpMode
