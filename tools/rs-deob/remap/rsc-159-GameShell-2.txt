@@ -1,0 +1,6 @@
+# rsc-159 GameShell. Earliest real names: state, drawCount, insetY, idleCycles from rsc-177; graphics is the rsc-115 Graphics field.
+jagex/client/GameShell.number994=state
+jagex/client/GameShell.number995=drawCount
+jagex/client/GameShell.number996=insetY
+jagex/client/GameShell.number997=idleCycles
+jagex/client/GameShell.call30d68b7e=graphics
