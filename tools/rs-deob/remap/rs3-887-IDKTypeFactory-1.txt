@@ -1,0 +1,4 @@
+# Earliest real names: rs3-910 IDKType, equal normalized body, same parameter count.
+doIDKTypeFactory2/0 -> getModel
+doIDKTypeFactory22/0 -> hasReadyHeads
+doIDKTypeFactory222/0 -> getHeadModel
