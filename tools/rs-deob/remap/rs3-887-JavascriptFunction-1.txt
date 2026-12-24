@@ -1,0 +1,2 @@
+# Earliest real name: rs3-910 FontProvider, equal normalized body, same parameter count.
+doJavascriptFunction2/4 -> getFontMetrics
