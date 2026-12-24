@@ -1,0 +1,3 @@
+# acp matches rs3-876 SoundSongCutsceneAction. The prior SoundSongCutsceneAction is NamedLinkNode.
+acp -> SoundSongCutsceneAction
+SoundSongCutsceneAction -> NamedLinkNode
