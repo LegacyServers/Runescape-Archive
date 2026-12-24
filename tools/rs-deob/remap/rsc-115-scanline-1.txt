@@ -1,0 +1,5 @@
+# rsc-115 ScanLine. Earliest real names from rsc-115: minX, maxX, minShade, maxShade.
+jagex/client/ScanLine.number1002=minX
+jagex/client/ScanLine.number1003=maxX
+jagex/client/ScanLine.number1004=minShade
+jagex/client/ScanLine.number1005=maxShade
