@@ -1,0 +1,3 @@
+# DataBlock160 matches rs3-876 CurveEvaluator. The mask pair matches rs2-742 ParticleLimits.
+DataBlock160 -> CurveEvaluator
+CurveEvaluator -> ParticleLimits
