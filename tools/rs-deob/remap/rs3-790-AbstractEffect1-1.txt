@@ -1,0 +1,3 @@
+# Earliest real names: rs3-887 AbstractEffect1 for DataBlock2506; rs3-790 SkillIterator for the type already named AbstractEffect1.
+DataBlock2506 -> AbstractEffect1
+AbstractEffect1 -> SkillIterator
