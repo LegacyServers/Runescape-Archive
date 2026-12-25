@@ -1,0 +1,3 @@
+# rs3-790 Scene. DataBlock2383 matches rs3-902 Scene. The empty Scene type is UninstantiableMarker.
+DataBlock2383 -> Scene
+Scene -> UninstantiableMarker
