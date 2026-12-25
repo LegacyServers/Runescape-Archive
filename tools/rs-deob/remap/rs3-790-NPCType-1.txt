@@ -1,0 +1,4 @@
+# Earliest real names: class262 is NPCType (rs3-876); the type named NPCType is ClanSettings (rs2-742); the type named ClanSettings is AlignedElement (rs3-790).
+class262 -> NPCType
+NPCType -> ClanSettings
+ClanSettings -> AlignedElement
