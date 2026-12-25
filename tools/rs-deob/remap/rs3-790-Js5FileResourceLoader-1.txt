@@ -1,0 +1,4 @@
+# Earliest real names. DataBlock1878 matches rs3-902 Js5FileResourceLoader.
+# The existing Js5FileResourceLoader is emitter get and set access.
+DataBlock1878=Js5FileResourceLoader
+Js5FileResourceLoader=EmitterPropertyAccess
